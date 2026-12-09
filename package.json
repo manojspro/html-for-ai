@@ -1,6 +1,6 @@
 {
 	"name": "html-for-ai",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "AI Token Saver — Zero-dependency, Edge-native TypeScript library that strips navbars, scripts, ads, and DOM bloat from raw HTML into crisp, token-efficient Markdown for LLMs and RAG pipelines. Built to maximize your AI efficiency and capability without burning huge tokens. Check it out at https://mprifact.pages.dev/npm/html-for-ai",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
