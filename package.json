@@ -1,0 +1,83 @@
+{
+	"name": "html-for-ai",
+	"version": "0.1.0",
+	"description": "AI Token Saver — Zero-dependency, Edge-native TypeScript library that strips navbars, scripts, ads, and DOM bloat from raw HTML into crisp, token-efficient Markdown for LLMs and RAG pipelines. Built to maximize your AI efficiency and capability without burning huge tokens. Check it out at https://mprifact.pages.dev/npm/html-for-ai",
+	"license": "MIT",
+	"author": "Manoj <https://github.com/manojspro>",
+	"homepage": "https://mprifact.pages.dev/npm/html-for-ai",
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"test:coverage": "vitest run --coverage",
+		"typecheck": "tsc --noEmit",
+		"lint": "biome check .",
+		"lint:fix": "biome check --write .",
+		"check:pkg": "publint && pnpm pack && attw html-for-ai-*.tgz && rm -f html-for-ai-*.tgz",
+		"check:all": "pnpm typecheck && pnpm lint && pnpm test:coverage && pnpm build && pnpm check:pkg",
+		"release": "changeset publish",
+		"build:playground": "pnpm build && cp dist/index.js playground/html-for-ai.js"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/manojspro/html-for-ai.git"
+	},
+	"bugs": {
+		"url": "https://github.com/manojspro/html-for-ai/issues"
+	},
+	"keywords": [
+		"ai-token-saver",
+		"token-saver",
+		"html-to-markdown",
+		"markdown",
+		"llm",
+		"ai",
+		"rag",
+		"tokens",
+		"edge",
+		"cloudflare-workers",
+		"zero-dependency",
+		"typescript"
+	],
+	"packageManager": "pnpm@12.26.0",
+	"type": "module",
+	"sideEffects": false,
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"bin": {
+		"html-for-ai": "./dist/cli.js"
+	},
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			},
+			"require": {
+				"types": "./dist/index.d.cts",
+				"default": "./dist/index.cjs"
+			}
+		}
+	},
+	"engines": {
+		"node": ">=20.0.0"
+	},
+	"devDependencies": {
+		"@arethetypeswrong/cli": "^0.18.5",
+		"@biomejs/biome": "^2.6.9",
+		"@changesets/cli": "^3.1.0",
+		"@types/node": "^26.6.11",
+		"@vitest/coverage-v8": "^5.1.2",
+		"publint": "^0.3.25",
+		"tsup": "^9.0.0",
+		"typescript": "^6.0.3",
+		"vitest": "^5.1.2"
+	}
+}

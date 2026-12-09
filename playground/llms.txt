@@ -1,0 +1,14 @@
+# html-for-ai - AI Token Saver
+
+> AI Token Saver — Zero-dependency, 6.68 KB gzipped, Edge-native TypeScript library and CLI that strips navbars, scripts, ads, hidden nodes, and DOM bloat from raw HTML into crisp, token-efficient GitHub-Flavored Markdown (GFM) for LLMs, RAG pipelines, and AI agents. Built to maximize your AI efficiency and capability without burning huge tokens.
+
+## Links
+- Package Hub & Docs: https://mprifact.pages.dev/npm/html-for-ai
+- Live Interactive Playground: https://mprifact.pages.dev/npm/html-for-ai
+- npm Package: https://www.npmjs.com/package/html-for-ai
+- GitHub Repository: https://github.com/manojspro/html-for-ai
+- License: MIT
+
+## Install
+```bash
+npm install html-for-ai

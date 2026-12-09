@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>html-for-ai — AI Token Saver | Zero-Dep HTML to Markdown for LLMs & RAG</title>
+	<meta name="description" content="AI Token Saver — Zero-dependency, 6.68 KB gzipped, Edge-native TypeScript library that strips navbars, scripts, ads, and DOM bloat from raw HTML into crisp GFM Markdown for LLMs and RAG pipelines. Built to maximize your AI efficiency without burning huge tokens." /><link rel="canonical" href="https://mprifact.pages.dev/npm/html-for-ai" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="https://mprifact.pages.dev/npm/html-for-ai" />
+	<meta property="og:title" content="html-for-ai — AI Token Saver for LLMs & RAG" />
+	<meta property="og:description" content="Maximize your AI efficiency without burning huge tokens. Pure TypeScript, zero jsdom, 6.68 KB gzipped—slash LLM input tokens by 60–80%." />
+
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:title" content="html-for-ai — AI Token Saver for LLMs" />
+	<meta name="twitter:description" content="Strip navbars, scripts, and DOM bloat into clean GFM Markdown. Live token savings calculator." />
+	<link rel="stylesheet" href="/styles.css" />
+
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "SoftwareApplication",
+		"name": "html-for-ai",
+		"applicationCategory": "DeveloperApplication",
+		"operatingSystem": "Cross-platform (Node.js 20+, Bun, Deno, Cloudflare Workers, Browsers)",
+		"softwareVersion": "1.0.0",
+		"license": "https://opensource.org/licenses/MIT",
+		"url": "https://mprifact.pages.dev/npm/html-for-ai",
+		"downloadUrl": "https://www.npmjs.com/package/html-for-ai",
+		"codeRepository": "https://github.com/manojspro/html-for-ai",
+		"description": "AI Token Saver — Zero-dependency, 6.68 KB gzipped, Edge-native TypeScript library that strips navbars, scripts, ads, and DOM bloat from raw HTML into crisp GFM Markdown for LLMs and RAG pipelines. Built to maximize your AI efficiency and capability without burning huge tokens.",
+		"offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+		"author": { "@type": "Person", "name": "Manoj", "url": "https://github.com/manojspro" }
+	}
+	</script>
+
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "FAQPage",
+		"mainEntity": [
+			{
+				"@type": "Question",
+				"name": "How much does html-for-ai reduce LLM token usage?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "On typical web pages with navigation bars, scripts, inline CSS, ads, and layout wrappers, html-for-ai reduces estimated input tokens by 60% to 80% while preserving headings, lists, fenced code blocks, and GFM tables."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Does html-for-ai require jsdom, cheerio, or Puppeteer?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "No. html-for-ai has zero runtime dependencies and uses a pure TypeScript tokenizer and lightweight AST, so it runs natively in Cloudflare Workers, Vercel Edge, Node.js 20+, Bun, Deno, and browsers."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "How does html-for-ai compare to turndown or jsdom + Readability?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Unlike turndown (which requires a DOM and does not strip boilerplate by default) or jsdom + Readability (which adds megabytes of server-only DOM overhead and outputs HTML), html-for-ai is 6.68 KB gzipped, strips noise automatically, supports GFM tables and code language detection, and returns built-in token savings metrics."
+				}
+			}
+		]
+	}
+	</script>
+</head>
+<body>
+	<header>
+		<div class="container nav">
+			<a class="brand" href="/">html-for-ai</a>
+			<nav class="nav-links" aria-label="Primary">
+				<a href="#playground">Playground</a>
+				<a href="#compare">Comparison</a>
+				<a href="#faq">FAQ</a>
+				<a href="/llms.txt">llms.txt</a>
+				<a href="https://github.com/manojspro/html-for-ai" target="_blank" rel="noopener">GitHub</a>
+				<a href="https://www.npmjs.com/package/html-for-ai" target="_blank" rel="noopener">npm</a>
+        <a href="https://mprifact.pages.dev/npm/html-for-ai" target="_blank" rel="noopener">MPrifact Docs</a>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container">
+		<section class="hero" style="border-top: none;">
+			<div class="pills">
+				<span class="pill">0 Dependencies</span>
+				<span class="pill">6.68 KB Gzipped</span>
+				<span class="pill">Edge & Browser Native</span>
+				<span class="pill">MIT License</span>
+			</div>
+			<h1>AI Token Saver: Turn Raw HTML Into Crisp Markdown</h1>
+      <p>
+        Built to maximize your AI efficiency and capability without burning huge tokens. Zero-dependency TypeScript library that strips navbars, scripts, ads, and DOM bloat—slashing LLM & RAG token usage by 60–80% with zero <code>jsdom</code> or Puppeteer.
+      </p>
+			<div class="install-bar">
+				<code id="install-cmd">npm install html-for-ai</code>
+				<button class="btn btn-primary" type="button" data-copy-id="install-cmd">Copy</button>
+			</div>
+		</section>
+
+		<section id="playground" style="border-top: none; padding-top: 8px;">
+			<div class="stats-bar" aria-live="polite">
+				<div class="stat-card">
+					<div class="stat-label">HTML → Markdown Chars</div>
+					<div class="stat-value" id="stat-chars">0 → 0</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-label">Est. Tokens Before → After</div>
+					<div class="stat-value" id="stat-tokens">0 → 0</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-label">Token Reduction</div>
+					<div class="stat-value stat-saved" id="stat-saved">0% saved</div>
+				</div>
+			</div>
+
+			<div class="controls">
+				<div class="presets">
+					<span style="font-size: 0.84rem; color: var(--muted);">Presets:</span>
+					<button class="btn" type="button" data-preset="blog">Bloated Blog Post</button>
+					<button class="btn" type="button" data-preset="docs">Docs (Code & Table)</button>
+					<button class="btn" type="button" data-preset="ecommerce">E-Commerce Product</button>
+				</div>
+				<div class="toggles">
+					<label><input type="checkbox" id="opt-main-only" checked /> mainContentOnly</label>
+					<label><input type="checkbox" id="opt-strip-links" /> stripLinks</label>
+					<label><input type="checkbox" id="opt-strip-images" /> stripImages</label>
+					<input class="url-input" id="opt-base-url" type="url" value="https://example.com" placeholder="baseUrl (optional)" aria-label="Base URL" />
+				</div>
+			</div>
+
+			<div class="split">
+				<div class="pane">
+					<div class="pane-header">
+						<span>Raw HTML Input</span>
+					</div>
+					<textarea id="html-input" spellcheck="false" aria-label="Raw HTML Input"></textarea>
+				</div>
+				<div class="pane">
+					<div class="pane-header">
+						<span>Clean GFM Markdown Output</span>
+						<button class="btn btn-primary" type="button" data-copy-id="md-output">Copy Markdown</button>
+					</div>
+					<textarea id="md-output" readonly spellcheck="false" aria-label="Clean Markdown Output"></textarea>
+				</div>
+			</div>
+		</section>
+
+		<section id="compare">
+			<h2>Benchmark & Feature Comparison</h2>
+			<table>
+				<thead>
+					<tr>
+						<th>Feature</th>
+						<th><code>html-for-ai</code></th>
+						<th><code>turndown</code></th>
+						<th><code>jsdom</code> + <code>Readability</code></th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr><td>Runtime dependencies</td><td>0</td><td>DOM required on server</td><td>Heavy DOM stack</td></tr>
+					<tr><td>Gzipped bundle size</td><td>6.68 KB</td><td>~14+ KB</td><td>Several MBs</td></tr>
+					<tr><td>Cloudflare Workers / Vercel Edge</td><td>Native</td><td>Partial</td><td>Not supported</td></tr>
+					<tr><td>Automatic ad/nav/script/hidden stripping</td><td>Built-in</td><td>Manual rules</td><td>Built-in</td></tr>
+					<tr><td>GFM tables & fenced code language</td><td>Built-in</td><td>Plugin required</td><td>Outputs HTML</td></tr>
+					<tr><td>Built-in token savings stats</td><td>Yes</td><td>No</td><td>No</td></tr>
+				</tbody>
+			</table>
+		</section>
+
+		<section id="faq">
+			<h2>Frequently Asked Questions</h2>
+			<details open>
+				<summary>How much does html-for-ai reduce LLM token usage?</summary>
+				<p>On typical content pages containing navigation bars, scripts, CSS, ads, and layout wrappers, <code>html-for-ai</code> cuts estimated tokens by 60–80% while preserving headings, nested lists, fenced code blocks, and GFM tables.</p>
+			</details>
+			<details>
+				<summary>Does it run in Cloudflare Workers, Vercel Edge, and browsers?</summary>
+				<p>Yes. It has zero runtime dependencies and uses a pure TypeScript tokenizer and AST—no <code>jsdom</code>, <code>cheerio</code>, or headless browser required.</p>
+			</details>
+			<details>
+				<summary>Can I use it from the command line?</summary>
+				<p>Yes. Pipe any HTML into <code>npx html-for-ai --main-only --stats</code> or pass a local HTML file path.</p>
+			</details>
+		</section>
+	</main>
+
+	<footer>
+		<div class="container footer-inner">
+			<div>MIT License © 2026 Manoj (<code>manojspro</code>)</div>
+			<div>
+				<a href="https://www.npmjs.com/package/html-for-ai" target="_blank" rel="noopener">npm</a> ·
+				<a href="https://github.com/manojspro/html-for-ai" target="_blank" rel="noopener">GitHub</a> ·
+				<a href="/llms.txt">llms.txt</a>
+			</div>
+		</div>
+	</footer>
+
+	<script type="module" src="/app.js"></script>
+</body>
+</html>
